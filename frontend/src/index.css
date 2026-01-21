@@ -1,21 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600&display=swap');
 @import "tailwindcss";
 
 :root {
   /* Minimal & Creative Palette */
   --color-base: #1a1a1a;
-  /* Off-Black / Charcoal */
-  --color-surface: #f5f5f0;
-  /* Off-White / Cream */
-  --color-accent: #5d7052;
-  /* Olive Green / Earthy */
-  --color-secondary: #e2e2dd;
-  /* Light Grayish/Beige for inputs/borders */
+  /* Off-Black */
+  --color-surface: #fdfdfc;
+  /* Warm Off-White */
+  --color-accent: #3a4a3b;
+  /* Deep Olive - stronger contrast */
+  --color-secondary: #e6e6e2;
+  /* Light Stone */
 
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
-  color-scheme: light dark;
+  color-scheme: light;
   color: var(--color-base);
   background-color: var(--color-surface);
 
@@ -33,23 +34,37 @@ body {
   min-height: 100vh;
   background-color: var(--color-surface);
   color: var(--color-base);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Syne', sans-serif;
 }
 
 #root {
   width: 100%;
 }
 
-/* Custom Utility Classes if needed beyond Tailwind */
+.font-heading {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Utilities */
 .bg-base {
   background-color: var(--color-base);
 }
 
 .bg-surface {
   background-color: var(--color-surface);
-}
-
-.bg-accent {
-  background-color: var(--color-accent);
 }
 
 .text-base {
@@ -60,6 +75,6 @@ body {
   color: var(--color-surface);
 }
 
-.text-accent {
-  color: var(--color-accent);
+.border-base {
+  border-color: var(--color-base);
 }
