@@ -93,7 +93,7 @@ const Login = () => {
                         <div className="space-y-2">
                             <div className="flex justify-between items-center ml-1">
                                 <label className="text-xs font-bold uppercase tracking-widest text-[#1a1a1a]">Password</label>
-                                <button type="button" className="text-xs font-semibold text-gray-500 hover:text-[#1a1a1a] transition-colors">Forgot Password?</button>
+                                <Link to="/forgot-password" className="text-xs font-semibold text-gray-500 hover:text-[#1a1a1a] transition-colors">Forgot Password?</Link>
                             </div>
 
                             <div className="relative">

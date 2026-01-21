@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 
 const notificationSchema = new mongoose.Schema({
     userId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
-    type: { type: String, enum: ['swap_request', 'swap_update', 'redemption_update', 'admin_message'], required: true },
+    type: { type: String, enum: ['swap_request', 'swap_update', 'redemption_update'], required: true },
     message: { type: String, required: true },
     isRead: { type: Boolean, default: false },
     createdAt: { type: Date, default: Date.now }
